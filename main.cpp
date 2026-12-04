@@ -1,12 +1,6 @@
 #include <string>
 #include <vector>
 
-void sum_range() {
-    int acc = 0;
-    for (int i = 10; i <= 20; ++i) acc += i;
-    (void)acc;
-}
-
 void count_bits() {
     unsigned int n = 0b10110101u;
     int bits = 0;
@@ -17,16 +11,6 @@ void count_bits() {
     (void)bits;
 }
 
-void center_digit() {
-    int n = 98765;
-    int digits = 0;
-    int temp = n;
-    while (temp > 0) { digits += 1; temp /= 10; }
-    for (int i = 1; i < digits / 2; ++i) n /= 10;
-    int center = n % 10;
-    (void)center;
-}
-
 void cube_value() {
     int x = 7;
     int cube = x * x * x;
@@ -34,19 +18,17 @@ void cube_value() {
 }
 
 extern "C" int sable_ember();
-extern "C" void verdant_canyon();
-extern "C" void swift_fjord();
-extern "C" void lunar_harbor();
-extern "C" void cobalt_compass();
+extern "C" void frost_harbor();
+extern "C" void eager_compass();
+extern "C" void misty_harbor();
+extern "C" void prime_maple();
 
 int main() {
-    sum_range();
     count_bits();
-    center_digit();
     cube_value();
-    verdant_canyon();
-    swift_fjord();
-    lunar_harbor();
-    cobalt_compass();
+    frost_harbor();
+    eager_compass();
+    misty_harbor();
+    prime_maple();
     return sable_ember();
 }
